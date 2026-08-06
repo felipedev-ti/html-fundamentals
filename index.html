@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML - Introdução à Computação</title>
+    <style>
+                body {
+            font-family: Arial, sans-serif;
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f0f8ff;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        
+        h2 {
+            color: #e74c3c;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 5px;
+        }
+        
+        h3 {
+            color: #8e44ad;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background-color: white;
+        }
+        
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+        
+        th {
+            background-color: #3498db;
+            color: white;
+        }
+        
+        tbody tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        
+        tfoot {
+            background-color: #e8f4fd;
+            font-weight: bold;
+        }
+        
+        img {
+            max-width: 200px;
+            height: auto;
+            margin: 10px;
+            border: 2px solid #3498db;
+            border-radius: 5px;
+        }
+        
+        p {
+            background-color: white;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 15px 0;
+        }
+        
+        ul, ol {
+            background-color: white;
+            padding: 20px;
+            border-radius: 5px;
+            margin: 15px 0;
+        }
+        
+        a {
+            color: #3498db;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        
+        a:hover {
+            text-decoration: underline;
+        }
+        
+        caption {
+            font-size: 1.2em;
+            font-weight: bold;
+            margin-bottom: 10px;
+            color: #2c3e50;
+        }
+        
+        div {
+            text-align: center;
+            margin: 20px 0;
+            padding: 15px;
+            background-color: white;
+            border-radius: 5px;
+        } 
+    </style>
+</head>
+<body>
+    <h1>HTML - HyperText Markup Language</h1>
+    <h5> <b>Introdução à Computação </b> - Fundamentos de HTML</h5>
+    <h2>O que é HTML?</h2>
+    <p>
+HTML (HyperText Markup Language) é uma linguagem de marcação usada para criar páginas web. Foi criada por Tim Berners-Lee em 1990 e é a base de todas as páginas da internet. HTML não é uma linguagem de programação, mas uma linguagem de marcação que estrutura conteúdo usando elementos e tags.
+</p>
+
+<center>
+    <p>
+        <a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/512/919/919827.png" width="250">
+        </a>
+
+        <img src="https://amt-it.com/wp-content/uploads/2020/09/Tim-Barners-Lee.jpg" width="250">
+
+        <a href="https://www.w3.org/" target="_blank">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7SCQXf4c0QoZWgba1qxfdCYuqzDTzBauHQg&s" width="100">
+        </a>
+    </p>
+</center>
+
+<h2>Estrutura Básica do HTML</h2>
+
+<p>
+Todo documento HTML possui uma estrutura padrão que deve ser seguida. A estrutura começa com a declaração DOCTYPE, seguida pelos elementos html, head e body. Cada parte tem uma função específica na organização do conteúdo da página.
+</p>
+<h3>Exemplo de Estrutura HTML</h3>
+<pre>&lt;!DOCTYPE html&gt;
+&lt;html lang="pt-br"&gt;
+ &lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;title&gt;Minha Página&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;Título Principal&lt;/h1&gt;
+  &lt;p&gt;Este é um parágrafo.&lt;/p&gt;
+ &lt;/body&gt;
+&lt;/html&gt;
+</pre>
+
+<h2>Principais Tags HTML</h2>
+<center>
+    <p>
+        <a href="https://www.w3schools.com/tags/" target="_blank">
+        <img src="https://docs.nomagic.com/download/attachments/55844094/HTML%20tag%20for%20fragments%20of%20unordered%20list.png?version=1&modificationDate=1446605365333&api=v2" width="150">
+        </a>
+        
+        <img src="https://www.dreamhost.com/blog/wp-content/uploads/2022/06/Learn-CSS-DreamHost-5.jpg" width="250">
+    </p>
+</center>
+
+<h4 align="center">Tags Fundamentais do HTML</h4>
+
+<table border="1">
+    <tr>
+        <th>Tag</th>
+        <th>Função</th>
+        <th>Exemplo</th>
+        <th>Tipo</th>
+    </tr>
+
+    <tr>
+        <td>&lt;html&gt;</td>
+        <td>Elemento raiz do documento</td>
+        <td>&lt;html lang="pt-br"&gt;</td>
+        <td>Container</td>
+    </tr>
+
+    <tr>
+        <td>&lt;head&gt;</td>
+        <td>Informações sobre o documento</td>
+        <td>&lt;head&gt;...&lt;/head&gt;</td>
+        <td>Metadados</td>
+    </tr>
+
+    <tr>
+        <td>&lt;body&gt;</td>
+        <td>Conteúdo visível da página</td>
+        <td>&lt;body&gt;...&lt;/body&gt;</td>
+        <td>Container</td> 
+    </tr>
+
+    <tr>
+        <td>&lt;title&gt;</td>
+        <td>Título da página</td>
+        <td>&lt;title&gt;Minha Página&lt;/title&gt;</td>
+        <td>Metadado</td>
+    </tr>
+
+    <tr>
+        <td>&lt;h1 a h6&gt;</td>
+        <td>Títulos e subtítulos</td>
+        <td>&lt;h1&gt;Título&lt;/h1&gt;</td>
+        <td>Texto</td>
+    </tr>
+
+    <tr>
+        <td>&lt;p&gt;</td>
+        <td>Parágrafos</td>
+        <td>&lt;p&gt;Texto do Parágrafo&lt;/p&gt;</td>
+        <td>Texto</td>
+    </tr>
+
+    <tr>
+        <td>&lt;br&gt;</td>
+        <td>Quebra de linha</td>
+        <td>Linha 1&lt;br&gt;linha 2&lt;&gt;</td>
+        <td>Vazio</td>
+    </tr>
+
+    <tr>
+        <td>&lt;a&gt;</td>
+        <td>Link</td>
+        <td>&lt;a href="url"&gt;Link&lt;/a&gt;</td>
+        <td>Inline</td>
+    </tr>
+</tbody>
+        <tfoot>
+            <tr>
+                <td colspan="4">HTML5 possui mais de 100 elementos diferentes</td>
+            </tr>
+        </tfoot>
+    </table>
+</table>
+
+<h2>Tags para Listas</h2>
+
+    <p>HTML oferece duas principais tipos de listas: ordenadas (numeradas) e não ordenadas (com marcadores). As listas são muito úteis para organizar informações de forma estruturada e clara.</p>
+
+    <h3>Lista Não Ordenada (ul)</h3>
+
+    <ul type="disc">
+        <li>Item com marcador circular</li>
+        <li>Outro item da lista</li>
+        <li>Terceiro item</li>
+    </ul>
+
+    <ul type="square">
+        <li>Item com marcador quadrado</li>
+        <li>Segundo item quadrado</li>
+    </ul>
+
+    <ul type="circle">
+        <li>Item com marcador circular vazio</li>
+        <li>Segundo item circular</li>
+    </ul>
+
+    <h3>Lista Ordenada (ol)</h3>
+
+    <ol type="1">
+        <li>Primeiro item numerado</li>
+        <li>Segundo item numerado</li>
+        <li>Terceiro item numerado</li>
+    </ol>
+
+    <ol type="A">
+        <li>Item com letra maiúscula</li>
+        <li>Segundo item com letra</li>
+    </ol>
+
+    <ol type="a">
+        <li>Item com letra minúscula</li>
+        <li>Segundo item minúsculo</li>
+    </ol>
+
+    <ol type="I">
+        <li>Item com numeral romano maiúsculo</li>
+        <li>Segundo item romano</li>
+    </ol>
+
+    <ol type="i">
+        <li>Item com numeral romano minúsculo</li>
+        <li>Segundo item romano minúsculo</li>
+    </ol>
+
+<h2>Tags para Imagens</h2>
+
+<center>
+    <p>
+        <img src="https://thumbs.dreamstime.com/b/mundo-verde-9531376.jpg" width="250">
+        <img src="https://mansfridsverige.se/wp-content/uploads/2010/08/logo-youtube.webp" width="250">
+        <a href="https://unsplash.com/" target="_blank">
+        <img src="https://static.vecteezy.com/system/resources/previews/006/998/431/non_2x/photo-camera-icons-photo-camera-icon-design-illustration-photo-camera-simple-sign-photo-camera-image-vector.jpg" width="140">
+        </a>
+    </p>
+</center>
+
+    <br>
+
+    <p>
+        A tag &lt;img&gt; é usada para inserir imagens em páginas HTML. É uma tag vazia (self-closing) 
+        que requer pelo menos o atributo src (source) para especificar o caminho da imagem. 
+        O atributo alt é importante para acessibilidade e o title fornece informações adicionais.
+    </p>
+
+<h2>Tags para Tabelas</h2>
+
+<p>
+    As tabelas em HTML são criadas usando várias tags que trabalham juntas para organizar dados em linhas e colunas. A estrutura básica inclui table, thead, tbody, tfoot, tr, th e td.
+</p>
+<center>
+    <a href="https://www.w3schools.com/html/html_tables.asp" target="_blank">
+    <img src="https://devhumor.com/content/uploads/images/June2016/html-table-animation.gif" width="200">
+    </a>
+</center>
+
+<h3>Exemplo de Tabela Completa</h3>
+
+    <h4 align="center">Exemplo de Uso das Tags de Tabela</h4>
+
+    <table>
+        <thead>
+            <tr bgcolor="#3498db">
+                <th>Tag</th>
+                <th>Descrição</th>
+                <th>Uso</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>&lt;table&gt;</td>
+                <td>Container principal</td>
+                <td>Envolve toda a tabela</td>
+            </tr>
+            <tr>
+                <td>&lt;thead&gt;</td>
+                <td>Cabeçalho da tabela</td>
+                <td>Contém os títulos das colunas</td>
+            </tr>
+            <tr>
+                <td>&lt;tbody&gt;</td>
+                <td>Corpo da tabela</td>
+                <td>Contém os dados principais</td>
+            </tr>
+            <tr>
+                <td>&lt;tfoot&gt;</td>
+                <td>Rodapé da tabela</td>
+                <td>Totais ou informações finais</td>
+            </tr>
+            <tr>
+                <td>&lt;tr&gt;</td>
+                <td>Linha da tabela</td>
+                <td>Cada linha de dados</td>
+            </tr>
+            <tr>
+                <td>&lt;th&gt;</td>
+                <td>Célula de cabeçalho</td>
+                <td>Títulos das colunas</td>
+            </tr>
+            <tr>
+                <td>&lt;td&gt;</td>
+                <td>Célula de dados</td>
+                <td>Conteúdo da tabela</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="4">Total: 7 tags principais para tabelas</td>
+            </tr>
+        </tfoot>
+    </table>
+
+<h2>Atributos Especiais para Tabelas</h2>
+
+<p>
+    As tabelas HTML possuem atributos especiais que permitem que células ocupem mais de uma coluna ou linha. Os atributos colspan e rowspan são fundamentais para criar layouts de tabela mais complexos.
+</p>
+
+    <h3>Exemplo com Colspan e Rowspan</h3>
+
+<center>
+    <h4>Demonstração de Colspan e Rowspan</h4>
+</center>
+
+    <table>
+        <thead>
+            <tr>
+                <th colspan="3">
+                Cabeçalho Principal (colspan=3)
+                </th>
+            </tr>
+
+            <tr>
+                <th>Coluna 1</th>
+                <th>Coluna 2</th>
+                <th>Coluna 3</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td rowspan="2">Esta célula ocupa 2 linhas (rowspan=2)</td>
+                <td>Dados 1</td>
+                <td>Dados 2</td>
+            </tr>
+            <tr>
+                <td>Dados 3</td>
+                <td>Dados 4</td>
+            </tr>
+            <tr>
+                <td>Dados 5</td>
+                <td colspan="2">Esta célula ocupa 2 colunas (colspan=2)</td>
+            </tr>
+        </tbody>
+    </table>
+
+<h2>Versões do HTML</h2>
+
+    <p>
+        HTML passou por várias versões desde sua criação. Cada versão trouxe novos recursos e melhorias. 
+        Atualmente usamos HTML5, que é a versão mais recente e moderna da linguagem.
+    </p>
+
+    <h3>Evolução das Versões</h3>
+
+    <ol type="I">
+        <li><b>HTML 1.0</b> (1991) - Primeira versão básica</li>
+        <li><b>HTML 2.0</b> (1995) - Primeira versão padronizada oficialmente</li>
+        <li><b>HTML 3.2</b> (1997) - Introduziu tabelas e scripts</li>
+        <li><b>HTML 4.01</b> (1999) - Separação de conteúdo e apresentação</li>
+        <li><b>XHTML 1.0</b> (2000) - HTML reformulado como XML</li>
+        <li><b>HTML5</b> (2014) - Versão atual com elementos semânticos</li>
+    </ol>
+
+<h2>Links e Navegação</h2>
+
+<center>
+    <a href="https://www.mozilla.org/" target="_blank">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Firefox_logo%2C_2019.svg/1280px-Firefox_logo%2C_2019.svg.png" width="150">
+    </a>
+
+    <a href="https://www.google.com/chrome/" target="_blank"></a>
+    <img src="https://images.icon-icons.com/2552/PNG/512/safari_ios_browser_logo_icon_152966.png" width="150">
+    </a>
+
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Google_Chrome_icon_%28February_2022%29.svg/3840px-Google_Chrome_icon_%28February_2022%29.svg.png" width="150">
+</center>
+
+    <br>
+
+    <p>
+        A tag &lt;a&gt; (anchor) é usada para criar hiperlinks em HTML. Esta é uma das características mais importantes da web, permitindo a navegação entre diferentes páginas e recursos. Os links podem apontar para outras páginas, arquivos ou seções da mesma página.
+    </p>
+
+    <h3>Tipos de Links</h3>
+
+    <ul>
+        <li><b>Links Externos</b> - Para outros sites (href="http://exemplo.com")</li>
+        <li><b>Links Internos</b> - Para outras páginas do mesmo site</li>
+        <li><b>Links para Email</b> - Para abrir o cliente de email (href="mailto:")</li>
+        <li><b>Links para Seções</b> - Para partes da mesma página (href="#secao")</li>
+        <li><b>Links para Arquivos</b> - Para download de documentos</li>
+    </ul>
+
+<h2>Recursos de Aprendizagem</h2>
+
+    <p>
+        Para continuar aprendendo HTML, existem muitos recursos online gratuitos e de qualidade. 
+        É importante praticar constantemente e experimentar com diferentes tags e atributos.
+    </p>
+
+    <ul>
+        <li><a href="https://www.w3schools.com/html/">W3Schools - Tutorial HTML Completo</a></li>
+        <li><a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML">MDN Web Docs - Referência HTML</a></li>
+        <li><a href="https://html.com/">HTML.com - Guias e Tutoriais</a></li>
+        <li><a href="https://www.codecademy.com/learn/learn-html">Codecademy - Curso Interativo HTML</a></li>
+        <li><a href="https://validator.w3.org/">W3C Validator - Validador de HTML</a></li>
+    </ul>
+
+    <p>
+        <i>"HTML é a linguagem universal da web. Dominar seus fundamentos é o primeiro passo para criar conteúdo online."</i>
+    </p>
+    <p>
+        HTML é a base de toda página web e compreender suas tags, atributos e estrutura é essencial para qualquer pessoa que queira trabalhar com desenvolvimento web ou simplesmente entender como a internet funciona.
+    </p>
+    
+    <p>
+        <b>Aluno:</b> Felipe Busquets Carreira / Engenharia de software / 2026
+    </p>
+    
+</body>
+</html>
+
+</body>
+</html>
