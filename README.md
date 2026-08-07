@@ -1,6 +1,6 @@
 # HTML & CSS Fundamentals
 
-Projeto acadêmico desenvolvido na disciplina **Introdução à Computação**, no curso de Engenharia de Software da **CEULP/ULBRA** (Palmas, TO). O objetivo é demonstrar, na prática, os fundamentos de estruturação e estilização de páginas web utilizando HTML5 e CSS puro.
+Projeto acadêmico desenvolvido na disciplina **Introdução à Computação**, no curso de Engenharia de Software da **CEULP/ULBRA**. O objetivo é demonstrar, na prática, os fundamentos de estruturação e estilização de páginas web utilizando HTML5 e CSS puro.
 
 ## 📖 Sobre o projeto
 
