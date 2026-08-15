@@ -56,7 +56,7 @@ html-fundamentals/
 
 **Felipe Busquets Carreira**.
 Estudante de Engenharia de Software - CEULP/ULBRA
-[GitHub](https://github.com/felipedev-ti) · [LinkedIn](https://linkedin.com/in/felipe-carreira-ba15093b4/)
+[GitHub](https://github.com/felipedev-ti) · [LinkedIn](https://www.linkedin.com/in/felipe-busquets-carreira-ba15093b4/)
 
 ---
 
@@ -112,4 +112,4 @@ html-fundamentals/
 
 **Felipe Busquets Carreira**.
 Software Engineering student - CEULP/ULBRA
-[GitHub](https://github.com/felipedev-ti) · [LinkedIn](https://linkedin.com/in/felipe-carreira-ba15093b4/)
+[GitHub](https://github.com/felipedev-ti) · [LinkedIn](https://www.linkedin.com/in/felipe-busquets-carreira-ba15093b4/)
