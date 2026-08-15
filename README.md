@@ -4,13 +4,11 @@
 
 ---
 
-## 🇧🇷 Português
-
 # HTML & CSS Fundamentals
 
 Projeto acadêmico desenvolvido na disciplina **Introdução à Computação**, no curso de Engenharia de Software da **CEULP/ULBRA**. O objetivo é demonstrar, na prática, os fundamentos de estruturação e estilização de páginas web utilizando HTML5 e CSS puro.
 
-Disponível em **português** e **inglês** — veja a estrutura do repositório abaixo.
+Disponível em **português** e **inglês** - veja a estrutura do repositório abaixo.
 
 ## 📖 Sobre o projeto
 
@@ -62,13 +60,11 @@ Estudante de Engenharia de Software - CEULP/ULBRA
 
 ---
 
-## 🇺🇸 English
-
 # HTML & CSS Fundamentals
 
 Academic project developed for the **Introduction to Computing** course, part of the Software Engineering program at **CEULP/ULBRA**. The goal is to demonstrate, in practice, the fundamentals of structuring and styling web pages using pure HTML5 and CSS.
 
-Available in **Portuguese** and **English** — see the repository structure below.
+Available in **Portuguese** and **English** - see the repository structure below.
 
 ## 📖 About the project
 
